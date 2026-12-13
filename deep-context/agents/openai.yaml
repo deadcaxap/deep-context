@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deep Context"
+  short_description: "Map decisions, check details, and critique with Stan"
+  default_prompt: "Use $deep-context to work through my project from its current state to the outcome I want."

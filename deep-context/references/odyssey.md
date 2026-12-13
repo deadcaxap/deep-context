@@ -1,0 +1,25 @@
+# Odyssey
+
+Odyssey is the complete map of the project's known branches and their history. Use the existing decision note as the entry point once its scope and visibility are clear. Create `DEEP-CONTEXT.md` in the project root only if no suitable note exists and that location is authorized for the material. Apply the same checks to linked branch files. Resolve paths and links from notes within the authorized scope before accessing them. Keep a compact overview at the top and branch histories below it. For a large branch, move details to a suitable local Markdown file and leave a brief summary in the overview. Update the same map across sessions. When writes are outside the task scope, show the requested view in chat.
+
+## Keep the overview current
+
+Use the map selection and access checks in SKILL.md first. For each meaningful change, update the affected history and its overview together when authorized. Include the applicable scope or version where earlier results could be mistaken for current evidence. Check any table, diagram and branch link against the updated entry. Preserve unrelated edits. If a view cannot be refreshed, identify the stale part in the handoff. For read-only requests, explain discrepancies in chat.
+
+## Record a branch
+
+- Give each branch a stable label, a parent when relevant, a current state and links to the decisions it affects. Let the map show sibling and cross-branch links. Use states such as open, accepted, declined, deferred, blocked, reopened and done. Use multiple facts where useful: a confirmed decision can still await implementation.
+- Preserve the sequence of questions, relevant replies and decisions for that branch. Keep each relevant turn in order with the speaker identified. Quote source wording only when necessary and authorized for the audience. Omit secrets, personal data and sensitive paths from quotes, summaries, links, diagnostics and diagrams. Label summaries as summaries. Record unanswered questions as open and keep yes, no and deferred outcomes distinct. A branch involving several decisions can link to their records instead of repeating their exchanges.
+- Record the reason when known. If a declined or deferred branch could become relevant again, record the condition when one is known. Build the current view from answers available at this point. When a decision changes, append the new answer and mark the specific part it supersedes. Keep the previous answer and any parts still in force. If the user allows an option, keep the decision to use it open unless they also choose it. Identify affected branches, work now awaiting an answer and finished work needing rework.
+- Link material findings from Stan to an existing branch when available. Preserve the difference between observed behavior, a hypothetical outcome, and a decision the user made. Record work separately from decisions. Link completed outputs and verification evidence when available. Record what behavior or conditions each check covered. When a change makes a check inapplicable, retain the result in history and mark the affected behavior as needing verification until current evidence covers it. Mark planned, in progress or needing rework as such. Show explicitly where the available sources end or the earlier history is unknown. Use only relevant material the user has authorized you to retain in the project's chosen storage. Omit secrets and personal data from every map, including local branch files. For shared or publishable files, summarize only what the audience is authorized to see.
+
+## Read and show the map
+
+- For a follow-up such as «what else could we do?», start with the overview and read only promising branches and their dependencies. Surface declined or deferred options with their original reasons and any changed conditions. If the user asks only for a view, present it and leave open decisions visible. A new question is useful when the user asks to decide or advance a branch.
+- For a full view, include every known branch in the overview with its current state and links to its history and results. Present a compact tree for simple projects or a Mermaid flowchart when cross-links matter and the surface can render it. For large maps, group branches and provide expandable Markdown details where supported. Use the same records to build each view so history and current state stay consistent.
+
+## Example: A Cinema With Two Endings
+
+A small cinema screens a short film with two endings. The director initially rejects audience voting because it could break the pacing. Later they choose to hold a vote at one festival screening. Odyssey keeps both answers and the reason for the original refusal. It reopens the voting and projection-cue branches for that one screening. The fixed ending remains the default elsewhere.
+
+Link the finished subtitles for both endings if they were verified. Leave ties open if the director never decided. The December can walk through a tie with ten seconds left before the projection cue. Odyssey records the answer under voting and links it to the projection plan.
